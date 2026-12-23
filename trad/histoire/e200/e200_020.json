@@ -194,19 +194,19 @@
     "id": "MSG_028",
     "locuteur": "Nagi",
     "en": "Hikari-san, if you believe the movie{SAUT}should remain as is, then I'm fine{SAUT}with it as well...{PAGE}However, I'd only support that decision{SAUT}if you truly want it. I don't want you to{SAUT}repress your true self.",
-    "fr": ""
+    "fr": "Hikari, si vous pensez que le film{SAUT}doit rester tel quel, alors cela me{SAUT}convient également...{PAGE}Mais je ne soutiendrai ce choix que si{SAUT}vous le voulez vraiment. Je ne veux pas que{SAUT}vous réprimez votre vrai moi. "
   },
   {
     "id": "MSG_029",
     "locuteur": "Hikari",
     "en": "My... true self? That movie... I...",
-    "fr": ""
+    "fr": "Mon... vrai moi ? Ce film... Je..."
   },
   {
     "id": "SEL_030",
     "choix": true,
     "en": "You're okay with how it is now?{OPTION}Don't you want a different ending?",
-    "fr": ""
+    "fr": "La fin actuelle te convient ?{OPTION}Tu ne veux pas d'une autre fin ?"
   },
   {
     "id": "MSG_031",
@@ -230,7 +230,7 @@
     "id": "MSG_034",
     "locuteur": "Hikari",
     "en": "Me?{PAGE}......",
-    "fr": ""
+    "fr": "Moi ?{PAGE}......"
   },
   {
     "id": "MSG_034_5",
